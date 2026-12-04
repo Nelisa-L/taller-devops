@@ -1,0 +1,9 @@
+name: Prueba DevOps
+on: [push]
+jobs:
+  hola:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Hola desde GitHub Actions"
+      - run: git --version && docker --version
